@@ -1,0 +1,61 @@
+.forbidden-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  /* background: linear-gradient(135deg, #007bff, #00a8ff); */
+  font-family: "Poppins", sans-serif;
+}
+
+.forbidden-card {
+  background: white;
+  padding: 60px 50px;
+  border-radius: 20px;
+  text-align: center;
+  width: 420px;
+  box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 0.6s ease;
+}
+
+.forbidden-title {
+  font-size: 80px;
+  color: #007bff;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.forbidden-text {
+  font-size: 24px;
+  color: #222;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.forbidden-desc {
+  color: #555;
+  font-size: 15px;
+  margin-bottom: 25px;
+  line-height: 1.5;
+}
+
+.forbidden-btn {
+  background: #007bff;
+  border: none;
+  color: white;
+  padding: 12px 30px;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.forbidden-btn:hover {
+  background: #0056d2;
+  transform: scale(1.05);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}

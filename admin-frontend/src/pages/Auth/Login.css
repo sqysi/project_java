@@ -1,0 +1,109 @@
+/* Toàn trang căn giữa, nền gradient xanh */
+.login-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  /* background: linear-gradient(135deg, #007bff, #00a8ff); */
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Thẻ form chính */
+.login-card {
+  background: #fff;
+  padding: 50px 40px;
+  border-radius: 20px;
+  width: 400px;
+  box-shadow: 0px 8px 30px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.login-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 12px 35px rgba(0, 0, 0, 0.2);
+}
+
+/* Tiêu đề */
+.login-title {
+  color: #007bff;
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.login-subtitle {
+  color: #555;
+  font-size: 15px;
+  margin-bottom: 25px;
+}
+
+/* Input */
+.login-input {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 15px;
+  margin-bottom: 15px;
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+
+.login-input:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 8px rgba(0, 123, 255, 0.25);
+}
+
+/* Nút đăng nhập */
+.login-btn {
+  width: 100%;
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.login-btn:hover {
+  background: #0056d2;
+  transform: scale(1.03);
+}
+
+/* Lỗi */
+.login-error {
+  color: #ff3333;
+  background: #ffe5e5;
+  padding: 8px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+/* Footer */
+.login-footer {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #555;
+}
+
+.login-footer a {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.login-footer a:hover {
+  text-decoration: underline;
+}
+/* Fix bị che trên đầu khi dùng cho trang Register */
+.login-container {
+  padding-top: 40px;   /* tạo khoảng cách xuống */
+  min-height: 100vh;   /* tránh nội dung bị đè */
+  display: flex;
+  justify-content: center;
+  align-items: flex-start; /* không ép giữa gây tràn */
+}
